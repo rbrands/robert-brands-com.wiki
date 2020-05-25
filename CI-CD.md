@@ -4,8 +4,8 @@ GitHub actions are used for CI - every commit and pull request to branch "master
 Every branch name like 'releases/...' will trigger a compilation and deployment to slot "release" in Azure Web App https://robert-brands-com-release.azurewebsites.net/
 
 Further documentation:
-Deployment: https://docs.microsoft.com/en-us/azure/app-service/deploy-continuous-deployment
-Action do deploy App Service: https://docs.microsoft.com/en-us/azure/app-service/deploy-github-actions
-List of SDK versions: https://dotnet.microsoft.com/download/dotnet-core/3.1
+* Deployment: https://docs.microsoft.com/en-us/azure/app-service/deploy-continuous-deployment
+* Action do deploy App Service: https://docs.microsoft.com/en-us/azure/app-service/deploy-github-actions
+* List of SDK versions: https://dotnet.microsoft.com/download/dotnet-core/3.1
 
 The most easiest way to start with actions is to create the workflow from the Deployment Center in the Azure App Service
