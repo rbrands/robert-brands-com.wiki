@@ -3,3 +3,5 @@ For this web app a more easy approach is used: Sensitive information will be lef
 * AzureAd:Domain
 * AzureAd:TenantId
 * AzureAd:ClientId
+* ASPNETCORE_ENVIRONMENT - Development/Staging depending on slot. This setting should be sticked to the corresponding slot. For environments used see https://docs.microsoft.com/en-us/aspnet/core/fundamentals/environments
+
