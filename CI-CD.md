@@ -4,7 +4,7 @@ GitHub actions are used for CI - every commit and pull request to branch "master
 
 Naming conventions for branches:
 * Releases: releases/\<date>[-<title>]
-* Working branch for developer: users/<user>/<feature>
+* Working branch for developer: users/\<user>/<feature>
 
 Every branch name like 'releases/...' will trigger a compilation and deployment to slot "release" in Azure Web App https://robert-brands-com-release.azurewebsites.net/
 
