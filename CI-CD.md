@@ -3,7 +3,7 @@ The Git workflow follows the "Release Flow" as used by Microsoft and described i
 GitHub actions are used for CI - every commit and pull request to branch "master" will be compiled and deployed to slot "dev" in Azure Web App https://robert-brands-com-dev.azurewebsites.net/
 
 Naming conventions for branches:
-* Releases: releases/<date>[-<title>]
+* Releases: releases/\<date>[-<title>]
 * Working branch for developer: users/<user>/<feature>
 
 Every branch name like 'releases/...' will trigger a compilation and deployment to slot "release" in Azure Web App https://robert-brands-com-release.azurewebsites.net/
