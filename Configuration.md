@@ -1,5 +1,7 @@
-The settings for the application are stored as usual in appsettings.json. To avoid storing secrets, keys or other sensitive information in the settings file see article https://docs.microsoft.com/en-us/aspnet/core/security/app-secrets for a broader approach.
-For this web app a more easy approach is used: Sensitive information will be left empty or marked with a comment in the application settings file, and it is expected to set the config values via environment. These are the values to be set:
+The settings for the application are stored as usual in appsettings.json. To avoid storing secrets, keys or other sensitive information in the settings file see article https://docs.microsoft.com/en-us/aspnet/core/security/app-secrets.
+Sensitive information will be left empty or marked with a comment in the application settings file, and it is expected to set the config values via the SecretManager for development and via environment in the App Service. 
+
+These are the values to be set:
 * AzureAd:Domain
 * AzureAd:TenantId
 * AzureAd:ClientId
