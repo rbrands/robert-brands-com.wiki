@@ -3,5 +3,11 @@ For this web app a more easy approach is used: Sensitive information will be lef
 * AzureAd:Domain
 * AzureAd:TenantId
 * AzureAd:ClientId
-* ASPNETCORE_ENVIRONMENT - Development/Staging depending on slot. This setting should be sticked to the corresponding slot. For environments used see https://docs.microsoft.com/en-us/aspnet/core/fundamentals/environments
+* ASPNETCORE_ENVIRONMENT - Development/Staging depending on slot. This setting should be sticky to the corresponding slot. For environments used see https://docs.microsoft.com/en-us/aspnet/core/fundamentals/environments
+* SiteDB:DatabaseName - Name of Cosmos DB to be used
+* SiteDB:CollectionName
+* SiteDB:EndPointUrl
+* SiteDB:AuthorizationKey
+
+For development with Visual Studio environment variables can be set on project settings page "Debugging". For Azure App Service set these values in "Settings/Configuration/Application Settings". Set it on slots dev and staging.
 
