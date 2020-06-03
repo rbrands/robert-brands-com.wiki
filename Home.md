@@ -14,3 +14,6 @@ For configuration handling and avoiding storing of secrets in source code see [[
 # Authentication
 The application supports authentication and several application roles, see [[Application Roles]]
 
+# Database
+As database in the backend Cosmos DB is used, see [[Cosmos DB]]
+
