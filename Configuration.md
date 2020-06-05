@@ -10,6 +10,7 @@ These are the values to be set:
 * SiteDB:CollectionName
 * SiteDB:EndPointUrl
 * SiteDB:AuthorizationKey
+* APPINSIGHTS_INSTRUMENTATIONKEY
 
 For development with Visual Studio environment variables can be set on project settings page "Debugging". For Azure App Service set these values in "Settings/Configuration/Application Settings". Set it on slots dev and staging.
 
