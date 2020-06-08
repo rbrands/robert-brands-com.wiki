@@ -10,6 +10,8 @@ These are the values to be set:
 * SiteDB:CollectionName
 * SiteDB:EndPointUrl
 * SiteDB:AuthorizationKey
+* RecaptchaSettings:SecretKey
+* RecaptchaSettings:SiteKey
 * TinyMCE:ApiKey - Api key to be used with rich-text editor TinyMCE, see https://tiny.cloud
 * FunctionSiteTools:StorageConnectionString
 * FunctionSiteTools:TranslateFunctionKey
