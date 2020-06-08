@@ -11,6 +11,9 @@ These are the values to be set:
 * SiteDB:EndPointUrl
 * SiteDB:AuthorizationKey
 * TinyMCE:ApiKey - Api key to be used with rich-text editor TinyMCE, see https://tiny.cloud
+* FunctionSiteTools:StorageConnectionString
+* FunctionSiteTools:TranslateFunctionKey
+* FunctionSiteTools:AnalyzeImageFunctionKey
 * APPINSIGHTS_INSTRUMENTATIONKEY
 
 For development with Visual Studio environment variables can be set on project settings page "Debugging". For Azure App Service set these values in "Settings/Configuration/Application Settings". Set it on slots dev and staging.
